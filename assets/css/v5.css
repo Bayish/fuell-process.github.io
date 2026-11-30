@@ -322,3 +322,74 @@ h1, h2, h3 { font-weight: 700; letter-spacing: -0.03em; }
 @media (max-width: 760px) { .v-mission__practice { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .v-mission__claim { flex-direction: column; align-items: flex-start; } }
 @media (prefers-reduced-motion: reduce) { .v-mission__card { transition: none; } .v-mission__card:hover { transform: none; } }
+
+/* process graphic (Lösungen und Prozessbausteine) – same component as on fuell-dispensing.com, v5 colours */
+.v-proc .proc { --red: var(--accent); --ink-2: var(--ink); --gray-50: #f3f6fa; --gray-100: var(--line); --gray-300: var(--line-strong); --head: var(--font); --body: var(--font); }
+.v-proc .link { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--accent); text-decoration: none; }
+.v-proc .link:hover { text-decoration: underline; }
+.v-proc .link svg { width: 16px; height: 16px; }
+.v-proc .vh { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.v-proc .proc__sw a { display: inline-flex; align-items: center; gap: 6px; }
+/* process graphic on the home page (Website-Lastenheft: interactive header graphic) – works without JS as a full list */
+.proc { --lab: #0c6b35; --lab-bg: #e8f4eb; --blue: #435f92; margin-top: 8px; }
+.proc__phases { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 10px; margin-bottom: 28px; }
+.proc__arrow { color: var(--muted); font-size: 20px; }
+.proc__phase { position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 72px; justify-content: center; padding: 14px 12px; border: 1px solid var(--gray-300); border-radius: 6px; background: var(--gray-50); color: var(--ink-2); font: 700 clamp(15px, 1.6vw, 19px)/1.2 var(--head); }
+.proc__phase--lab { background: var(--lab-bg); color: var(--lab); border-color: #cfe6d6; }
+.proc__phase--own { box-shadow: 0 6px 20px rgba(0,0,0,.08); border-color: var(--ink-2); background: #fff; }
+.proc__marks { display: flex; gap: 10px; }
+.proc__marks i { display: block; width: 36px; height: 3px; background: var(--red); }
+.proc__marks i + i { background: var(--blue); }
+.proc__pick { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
+.proc__stations { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px; margin: 0; padding: 0; list-style: none; }
+.proc__stations li { position: relative; }
+.proc__stations li + li::before { content: ""; position: absolute; left: -18px; top: 38%; width: 14px; height: 2px; background: var(--gray-300); }
+.proc__st { display: flex; flex-direction: column; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; text-align: center; color: var(--ink-2); }
+.proc__thumb { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; padding: 10px; background: #fff; border: 1px solid var(--gray-300); border-radius: 6px; transition: border-color .2s, box-shadow .2s, transform .2s; }
+.proc__thumb img, .proc__thumb svg { position: absolute; inset: 10px; width: calc(100% - 20px); height: calc(100% - 20px); object-fit: contain; }
+.proc__label { position: relative; padding: 12px 0 10px; font: 700 clamp(15px, 1.5vw, 19px)/1.2 var(--head); }
+.proc__label::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 0; height: 3px; background: var(--red); transform: translateX(-50%); transition: width .25s; }
+.proc__st:hover .proc__thumb { border-color: var(--ink-2); }
+.proc__st[aria-expanded="true"] .proc__thumb { border-color: var(--red); box-shadow: 0 8px 24px rgba(134,38,51,.15); transform: translateY(-2px); }
+.proc__st[aria-expanded="true"] .proc__label { color: var(--red); }
+.proc__st[aria-expanded="true"] .proc__label::after { width: 48px; }
+.proc__sw { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; margin: 18px 0 0; padding: 16px 4px 0; border-top: 1px solid var(--gray-300); }
+.proc__sw a, .proc__sw-cal { font: 600 clamp(15px, 1.5vw, 18px)/1.3 var(--head); color: var(--ink-2); text-decoration: none; }
+.proc__sw a:hover { color: var(--red); text-decoration: underline; }
+.proc__sw-cal { padding: 0; border: 0; background: none; color: var(--red); cursor: pointer; font-weight: 700; }
+.proc__sw-cal[aria-expanded="true"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 3px; }
+.proc__panel, .proc__phase-panel { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(18px, 3vw, 40px); align-items: center; margin-top: 22px; padding: clamp(18px, 3vw, 32px); background: #fff; border: 1px solid var(--gray-100); border-left: 4px solid var(--red); box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+.proc__phase-panel { grid-template-columns: 1fr; border-left-color: var(--lab); margin: 0 0 24px; }
+.proc__media { margin: 0; }
+.proc__media img { width: 100%; max-height: 340px; object-fit: contain; }
+.proc__media figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); text-align: center; }
+.proc__text h3 { margin-bottom: 10px; font-size: clamp(19px, 2vw, 24px); color: var(--ink-2); }
+.proc__text p { margin: 0 0 12px; }
+.proc__phase-panel .link { color: var(--lab); }
+.proc .ext { width: 14px; height: 14px; vertical-align: -1px; }
+.proc__svg { width: 100%; height: auto; }
+.proc__svg-t { font: 600 13px var(--body); fill: var(--ink-2); }
+.proc__svg-l { font: 700 13px var(--head); fill: var(--ink); }
+.proc__svg-box { fill: #fff; stroke: var(--gray-300); stroke-width: 2; }
+.proc__svg-fill { fill: var(--gray-100); stroke: var(--gray-300); }
+.proc__svg-red { fill: none; stroke: var(--red); stroke-width: 2.5; }
+.proc__svg-line { fill: none; stroke: var(--muted); stroke-width: 2; }
+.proc__svg--mini .proc__svg-t { display: none; }
+/* with JS: one area and one station at a time, fading in */
+.proc.is-js [data-proc-phase][hidden], .proc.is-js [data-proc-panel][hidden] { display: none; }
+.proc.is-js [data-proc-panel]:not([hidden]), .proc.is-js .proc__phase-panel:not([hidden]) { animation: procIn .35s ease; }
+@keyframes procIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .proc.is-js [data-proc-panel], .proc.is-js .proc__phase-panel { animation: none !important; } .proc__thumb { transition: none; } }
+@media (max-width: 900px) {
+  .proc__stations { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: minmax(150px, 40%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; gap: 14px; }
+  .proc__stations li { scroll-snap-align: start; }
+  .proc__stations li + li::before { display: none; }
+  .proc__panel { grid-template-columns: 1fr; }
+  .proc__media img { max-height: 260px; }
+}
+@media (max-width: 600px) {
+  .proc__phases { grid-template-columns: 1fr; gap: 6px; }
+  .proc__arrow { transform: rotate(90deg); justify-self: center; line-height: 1; }
+  .proc__phase { min-height: 54px; }
+  .proc__sw { flex-direction: column; }
+}
