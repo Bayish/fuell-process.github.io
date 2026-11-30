@@ -483,11 +483,9 @@ html, body { overflow-x: clip; }   /* elements waiting to slide in from the side
 .proc { --lab: #0c6b35; --lab-bg: #e8f4eb; --blue: #435f92; margin-top: 8px; }
 .proc__phases { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 10px; margin-bottom: 28px; }
 .proc__arrow { color: var(--muted); font-size: 20px; }
-.proc__phase { position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 72px; justify-content: center; padding: 14px 12px; border: 1px solid var(--gray-300); border-radius: 6px; background: var(--gray-50); color: var(--ink-2); font: 700 clamp(15px, 1.6vw, 19px)/1.2 var(--head); cursor: pointer; transition: border-color .2s, box-shadow .2s, background-color .2s; }
+.proc__phase { position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 72px; justify-content: center; padding: 14px 12px; border: 1px solid var(--gray-300); border-radius: 6px; background: var(--gray-50); color: var(--ink-2); font: 700 clamp(15px, 1.6vw, 19px)/1.2 var(--head); }
 .proc__phase--lab { background: var(--lab-bg); color: var(--lab); border-color: #cfe6d6; }
-.proc__phase:hover { border-color: var(--ink-2); }
-.proc__phase[aria-expanded="true"] { box-shadow: 0 6px 20px rgba(0,0,0,.08); border-color: var(--ink-2); background: #fff; }
-.proc__phase--lab[aria-expanded="true"] { border-color: var(--lab); }
+.proc__phase--own { box-shadow: 0 6px 20px rgba(0,0,0,.08); border-color: var(--ink-2); background: #fff; }
 .proc__marks { display: flex; gap: 10px; }
 .proc__marks i { display: block; width: 36px; height: 3px; background: var(--red); }
 .proc__marks i + i { background: var(--blue); }
