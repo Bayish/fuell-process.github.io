@@ -393,3 +393,12 @@ h1, h2, h3 { font-weight: 700; letter-spacing: -0.03em; }
   .proc__phase { min-height: 54px; }
   .proc__sw { flex-direction: column; }
 }
+/* fuell-process: the areas are clickable – Entwicklung and Qualitätskontrolle show FÜLL Lab Automation */
+.v-proc .proc__phase { cursor: pointer; transition: border-color .2s, box-shadow .2s, background-color .2s; }
+.v-proc .proc__phase:hover { border-color: var(--ink); }
+.v-proc .proc__phase--own { box-shadow: none; background: var(--gray-50); border-color: var(--gray-300); }
+.v-proc .proc__phase[aria-expanded="true"] { background: #fff; border-color: var(--ink); box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.v-proc .proc__phase--lab[aria-expanded="true"] { border-color: var(--lab); }
+.v-proc .proc__phase-panel--lab { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.v-proc .proc__phase-panel--lab .link { color: var(--lab); }
+@media (max-width: 900px) { .v-proc .proc__phase-panel--lab { grid-template-columns: 1fr; } }
