@@ -107,6 +107,28 @@
       (next.decode ? next.decode() : Promise.resolve()).then(show, show);
     });
   });
+  // process graphic (home page): areas (Entwicklung / Produktion / Qualitätskontrolle) and stations open one at a time;
+  // without JS everything stays visible as a list
+  document.querySelectorAll('[data-proc]').forEach(function (box) {
+    box.classList.add('is-js');
+    var groups = { phase: [], station: [] };
+    box.querySelectorAll('[data-proc-btn]').forEach(function (b) { groups[b.getAttribute('data-proc-btn')].push(b); });
+    function show(kind, btn) {
+      groups[kind].forEach(function (b) {
+        var on = b === btn || b.getAttribute('aria-controls') === btn.getAttribute('aria-controls');
+        b.setAttribute('aria-expanded', String(on));
+        var el = document.getElementById(b.getAttribute('aria-controls')); if (el) el.hidden = !on;
+      });
+      // phones: the station row scrolls sideways – keep the chosen station in view (without moving the page)
+      var row = btn.closest('.proc__stations');
+      if (row && row.scrollWidth > row.clientWidth) row.scrollLeft = btn.parentNode.offsetLeft - row.offsetLeft - 8;
+    }
+    ['phase', 'station'].forEach(function (kind) {
+      var start = groups[kind].filter(function (b) { return b.getAttribute('aria-expanded') === 'true'; })[0];
+      if (start) show(kind, start);
+      groups[kind].forEach(function (b) { b.addEventListener('click', function () { show(kind, b); }); });
+    });
+  });
   // reveal on scroll: elements marked in the HTML plus the building blocks of the sub-pages (added here, staggered per parent)
   var AUTO = '.head, .kn-prose > h2, .kn-table, .kn-cta, .pg-card, .kn-card, .pg-facts li, .pg-split__text, .pg-timeline li, .pg-dl, .pg-video, ' +
              '.kn-term, .qa, .pg-logos__group, .pg-chips li, .pg-contact__card, .pg-quote, .kn-letter h2';
