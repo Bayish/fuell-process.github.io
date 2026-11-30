@@ -39,14 +39,72 @@
     }).observe(v);
   }
   // videos: YouTube is loaded only after a click (privacy-friendly youtube-nocookie.com)
+  // privacy settings (DSGVO): no cookies; YouTube only with consent. Choice + date in this browser, asked again after 12 months,
+  // changeable via "Datenschutz-Einstellungen" in the footer. Closing (×, Escape) = only necessary.
+  var KEY = 'fuell-consent', YEAR = 365 * 864e5, box = document.getElementById('consent'), pending = null;
+  function choice() {
+    try { var c = JSON.parse(localStorage.getItem(KEY) || 'null'); return c && c.v === 1 && Date.now() - c.t < YEAR ? c : null; } catch (e) { return null; }
+  }
+  function allowed() { var c = choice(); return !!(c && c.youtube); }
+  function play(b) {
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0';
+    f.title = b.getAttribute('data-title');
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    b.parentNode.replaceChild(f, b);
+  }
+  if (box) {
+    var prefs = box.querySelector('#consent-prefs'), yt = box.querySelector('#consent-yt'),
+        prefsBtn = box.querySelector('[data-consent-prefs]'), saveBtn = box.querySelector('[data-consent="save"]');
+    var showPrefs = function (on) { prefs.hidden = !on; prefsBtn.hidden = on; saveBtn.hidden = !on; prefsBtn.setAttribute('aria-expanded', String(on)); };
+    var openBox = function (withPrefs) {
+      yt.checked = allowed(); showPrefs(!!withPrefs); box.hidden = false;
+      (withPrefs ? yt : box.querySelector('[data-consent="all"]')).focus();
+    };
+    var store = function (youtube) {
+      var before = allowed();
+      try { localStorage.setItem(KEY, JSON.stringify({ v: 1, youtube: youtube, t: Date.now() })); } catch (e) {}
+      box.hidden = true;
+      if (before && !youtube && document.querySelector('iframe[src*="youtube"]')) { location.reload(); return; }   // withdrawn: unload videos
+      if (youtube && pending) play(pending);
+      pending = null;
+    };
+    if (!choice()) openBox(false);
+    prefsBtn.addEventListener('click', function () { showPrefs(true); yt.focus(); });
+    box.querySelectorAll('[data-consent]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-consent');
+        store(v === 'all' ? true : v === 'save' ? yt.checked : false);
+      });
+    });
+    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !box.hidden) store(choice() ? allowed() : false); });
+    document.querySelectorAll('[data-consent-open]').forEach(function (b) { b.addEventListener('click', function () { openBox(true); }); });
+  }
   document.querySelectorAll('[data-yt]').forEach(function (b) {
     b.addEventListener('click', function () {
-      var f = document.createElement('iframe');
-      f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0';
-      f.title = b.getAttribute('data-title');
-      f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
-      f.allowFullscreen = true;
-      b.parentNode.replaceChild(f, b);
+      if (allowed() || !box) play(b); else { pending = b; openBox(false); }
+    });
+  });
+  // product cards with several views: a click on a thumbnail crossfades to that view (loaded first, then shown – no flicker)
+  document.querySelectorAll('.pg-card__views').forEach(function (g) {
+    var box = g.previousElementSibling, main = box && box.querySelector('img');
+    if (!main) return;
+    g.addEventListener('click', function (ev) {
+      var b = ev.target.closest('.pg-card__view'); if (!b || b.getAttribute('aria-pressed') === 'true') return;
+      g.querySelectorAll('.pg-card__view').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      var next = main.cloneNode(false);
+      next.src = b.getAttribute('data-src'); next.alt = b.getAttribute('data-alt'); next.loading = 'eager';
+      next.classList.add('is-leaving');
+      var show = function () {
+        box.appendChild(next);
+        requestAnimationFrame(function () { requestAnimationFrame(function () {
+          next.classList.remove('is-leaving'); main.classList.add('is-leaving');
+          var old = main; main = next;
+          setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, 400);
+        }); });
+      };
+      (next.decode ? next.decode() : Promise.resolve()).then(show, show);
     });
   });
   // reveal on scroll: elements marked in the HTML plus the building blocks of the sub-pages (added here, staggered per parent)
@@ -134,7 +192,7 @@
     // one "unit" per question: its box (.cf__f / fieldset / consent line), the controls and the field name
     var units = Array.prototype.map.call(form.querySelectorAll('.cf__f, .cf__consent'), function (box) {
       var ctl = box.querySelectorAll('input, select, textarea');
-      return { box: box, ctl: ctl, name: ctl.length ? ctl[0].name : '' };
+      return { box: box, ctl: ctl, name: ctl.length ? ctl[0].name.replace(/\[\]$/, '') : '' };   // "files[]" → files (PHP needs the [] for several values)
     }).filter(function (u) { return u.name && u.name !== 'website'; });
     var byName = function (n) { return units.filter(function (u) { return u.name === n; })[0]; };
     function label(u) {
@@ -273,5 +331,22 @@
         if (btn && document.contains(btn) && !/^\/(.*\/)?(danke|thank-you|merci|gracias|tesekkurler)\/$/.test(location.pathname)) { btn.disabled = false; btn.innerHTML = btnHtml; }
       });
     });
+  });
+})();
+
+// Schema page: under each tour a link to the photos of real plants of the selected type – shown only for types with photos
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('[data-photos]'), function (box) {
+    var ids; try { ids = JSON.parse(box.getAttribute('data-photos')); } catch (e) { return; }
+    var a = box.querySelector('a'), span = a.querySelector('span'), base = a.getAttribute('href').split('#')[0], tpl = box.getAttribute('data-label');
+    var ladder = box.parentNode.querySelector('[data-ladder]');
+    if (!ladder) return;
+    function update() {
+      var b = ladder.querySelector('button[aria-pressed="true"]'), id = b && b.getAttribute('data-id'), on = !!id && ids.indexOf(id) >= 0;
+      box.hidden = !on;
+      if (on) { a.href = base + '#' + id; span.textContent = tpl.replace('{name}', b.getAttribute('data-name')); }
+    }
+    new MutationObserver(update).observe(ladder, { subtree: true, attributes: true, attributeFilter: ['aria-pressed'] });
+    update();
   });
 })();

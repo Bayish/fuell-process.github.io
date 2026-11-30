@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow">
+  <style>html.fpg-locked body{display:none!important}html.fpg-denied body>*:not(.fpg-deny){display:none!important}.fpg-deny{font:16px/1.6 system-ui,sans-serif;max-width:520px;margin:18vh auto;padding:0 24px;color:#1b1f23}.fpg-deny button{margin-top:16px;padding:10px 18px;font:inherit;cursor:pointer}</style>
+  <script>
+  /* Preview access check – simple browser prompt, not real security. */
+  (function () {
+    var H = '9a2ebb00508dfcb446b7c845bf572ad95cef7db6b07c463ba793637099b58980', K = 'fpg-preview', root = document.documentElement;
+    try { if (sessionStorage.getItem(K) === H) return; } catch (e) {}
+    root.classList.add('fpg-locked');
+    function deny() {
+      function show() {
+        root.classList.remove('fpg-locked'); root.classList.add('fpg-denied');
+        var d = document.createElement('div'); d.className = 'fpg-deny';
+        d.innerHTML = '<h1 style="font-size:24px">Geschützte Vorschau / Protected preview</h1><p>Benutzername oder Passwort falsch. / Wrong username or password.</p><button type="button">Erneut versuchen / Try again</button>';
+        d.querySelector('button').onclick = function () { location.reload(); };
+        document.body.insertBefore(d, document.body.firstChild);
+      }
+      if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+    }
+    var u = window.prompt('Geschützte Vorschau – Benutzername / Protected preview – username:');
+    if (u === null) return deny();
+    var p = window.prompt('Passwort / Password:');
+    if (p === null) return deny();
+    if (!(window.crypto && crypto.subtle)) return deny();
+    crypto.subtle.digest('SHA-256', new TextEncoder().encode(u.trim() + ':' + p)).then(function (buf) {
+      var h = Array.prototype.map.call(new Uint8Array(buf), function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
+      if (h === H) { try { sessionStorage.setItem(K, H); } catch (e) {} root.classList.remove('fpg-locked'); }
+      else deny();
+    }, deny);
+  })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confidentialité | Füll Systembau</title>
+  <meta name="description" content="Comment Füll Systembau GmbH traite les données personnelles sur ce site : formulaire de contact, candidatures, vidéos et vos droits.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Füll Systembau">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://bayish.github.io/fuell-process.github.io/fuell-dispensing/fr/confidentialite/">
+  <meta property="og:title" content="Confidentialité | Füll Systembau">
+  <meta property="og:description" content="Comment Füll Systembau GmbH traite les données personnelles sur ce site : formulaire de contact, candidatures, vidéos et vos droits.">
+  <meta property="og:image" content="https://bayish.github.io/fuell-process.github.io/fuell-dispensing/assets/img/dosieranlage-dosierzentrum.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/fuell-process.github.io/fuell-dispensing/assets/img/favicon-32.png?v=691ca975" sizes="32x32" type="image/png">
+  <link rel="icon" href="/fuell-process.github.io/fuell-dispensing/assets/img/favicon-192.png?v=c9fe9f39" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/fuell-process.github.io/fuell-dispensing/assets/img/apple-touch-icon.png?v=e8b2a5eb">
+  <link rel="preload" href="/fuell-process.github.io/fuell-dispensing/assets/fonts/montserrat-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fuell-process.github.io/fuell-dispensing/assets/fonts/pt-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fuell-process.github.io/fuell-dispensing/assets/fonts/montserrat-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fuell-process.github.io/fuell-dispensing/assets/css/site.css?v=2754149f">
+  <link rel="stylesheet" href="/fuell-process.github.io/fuell-dispensing/assets/css/knowledge.css?v=6ceba060">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://fuell-dispensing.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Politique de confidentialité",
+          "item": "https://fuell-dispensing.com/fr/confidentialite/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Aller au contenu</a>
+  <div class="topbar"><div class="container topbar__in">
+    <a class="topbar__phone" href="tel:+4961265980"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>Téléphone: +49 6126 598-0</span></a>
+    <details class="langs"><summary><span class="vh">Langue: </span><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span aria-hidden="true">FR</span><span class="vh">Français</span></summary><ul><li><a href="/fuell-process.github.io/fuell-dispensing/datenschutz/" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="vh">Deutsch</span></a></li><li><a href="/fuell-process.github.io/fuell-dispensing/en/privacy-policy/" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="vh">English</span></a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/confidentialite/" hreflang="fr" lang="fr" title="Français" aria-current="true"><span aria-hidden="true">FR</span><span class="vh">Français</span></a></li><li><a href="/fuell-process.github.io/fuell-dispensing/es/privacidad/" hreflang="es" lang="es" title="Español"><span aria-hidden="true">ES</span><span class="vh">Español</span></a></li><li><a href="/fuell-process.github.io/fuell-dispensing/tr/gizlilik/" hreflang="tr" lang="tr" title="Türkçe"><span aria-hidden="true">TR</span><span class="vh">Türkçe</span></a></li></ul></details>
+  </div></div>
+  <header class="header">
+    <div class="container header__in">
+      <a class="brand" href="/fuell-process.github.io/fuell-dispensing/fr/" aria-label="Füll Systembau"><img src="/fuell-process.github.io/fuell-dispensing/assets/img/fuell-dispensing-logo.png" width="256" height="70" alt="FÜLL Dispensing Systems"></a>
+      <nav class="nav" id="nav" aria-label="Navigation"><ul class="menu"><li class="menu__item"><a class="menu__top" href="/fuell-process.github.io/fuell-dispensing/fr/installations-de-dosage/">Produits et prestations</a><button class="menu__toggle" type="button" aria-expanded="false" aria-controls="sub0" aria-label="Sous-menu: Produits et prestations"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="menu__sub" id="sub0"><li><a href="/fuell-process.github.io/fuell-dispensing/fr/installations-de-dosage/">Vue d’ensemble: Produits et prestations</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/installations-de-dosage/">Installations de dosage</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/vannes-de-dosage/">Vannes de dosage</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/schemas/">Installations en schéma</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/logiciel-de-dosage/">Logiciel de dosage</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/agitateurs/">Agitateurs</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/peripheriques/">Périphériques</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/systemes-de-stockage/">Systèmes de stockage</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/ingenierie/">Ingénierie</a></li></ul></li><li class="menu__item"><a class="menu__top" href="/fuell-process.github.io/fuell-dispensing/fr/marches/">Marchés</a><button class="menu__toggle" type="button" aria-expanded="false" aria-controls="sub1" aria-label="Sous-menu: Marchés"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="menu__sub" id="sub1"><li><a href="/fuell-process.github.io/fuell-dispensing/fr/marches/">Vue d’ensemble: Marchés</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/marches/impression-emballage/">Impression et emballage</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/marches/peintures-vernis/">Peintures et vernis</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/marches/chimie/">Chimie</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/marches/cosmetique-pharmacie/">Cosmétique, pharma, alimentaire</a></li></ul></li><li class="menu__item"><a class="menu__top" href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/">Entreprise</a><button class="menu__toggle" type="button" aria-expanded="false" aria-controls="sub2" aria-label="Sous-menu: Entreprise"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="menu__sub" id="sub2"><li><a href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/">Vue d’ensemble: Entreprise</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/#gruppe">Sites</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/#historie">Historique</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/#staerken">Forces et valeurs</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/references/">Références</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/references/#fallstudien">Études de cas</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/#zertifizierungen">Certifications</a></li></ul></li><li class="menu__item"><span class="menu__top">Infos</span><button class="menu__toggle" type="button" aria-expanded="false" aria-controls="sub3" aria-label="Sous-menu: Infos"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="menu__sub" id="sub3"><li><a href="/fuell-process.github.io/fuell-dispensing/fr/guide/">Guides (DE)</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/glossaire/">Glossaire (DE)</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/videos/">Vidéos</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/telechargements/">Téléchargements</a></li><li><a href="https://www.youtube.com/channel/UCuraxCQK4nHG1uWadnqBxdQ" target="_blank" rel="noopener">Chaîne YouTube <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li></ul></li><li class="menu__item"><a class="menu__top" href="/fuell-process.github.io/fuell-dispensing/fr/contact/">Contact</a><button class="menu__toggle" type="button" aria-expanded="false" aria-controls="sub4" aria-label="Sous-menu: Contact"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="menu__sub" id="sub4"><li><a href="/fuell-process.github.io/fuell-dispensing/fr/contact/">Vue d’ensemble: Contact</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/contact/">Formulaire de contact</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/contact/#service">Service</a></li></ul></li></ul></nav>
+      <button class="header__search" type="button" aria-haspopup="dialog" aria-label="Rechercher" title="Rechercher"
+        data-src="/fuell-process.github.io/fuell-dispensing/search/fr.json?v=mx33m509" data-labels="{&quot;open&quot;:&quot;Rechercher&quot;,&quot;placeholder&quot;:&quot;Rechercher dans le guide et le glossaire …&quot;,&quot;hint&quot;:&quot;Par exemple : viscosité, ATEX, agitateur, retrofit&quot;,&quot;none&quot;:&quot;Aucun résultat – essayez un autre terme.&quot;,&quot;count&quot;:&quot;{n} résultats&quot;,&quot;ratgeber&quot;:&quot;Guide&quot;,&quot;glossar&quot;:&quot;Glossaire&quot;,&quot;close&quot;:&quot;Fermer&quot;,&quot;error&quot;:&quot;La recherche n’est pas disponible pour le moment.&quot;}"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <a class="btn btn--red header__cta" href="/fuell-process.github.io/fuell-dispensing/fr/contact/">Demander une offre</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="kn-head kn-head--hub">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/fuell-process.github.io/fuell-dispensing/fr/">Accueil</a></li><li aria-current="page">Politique de confidentialité</li></ol></nav>
+        <h1>Politique de confidentialité</h1>
+        <p class="kn-hub-lead">Ceci est une traduction. Seule la version allemande fait foi : <a href="/fuell-process.github.io/fuell-dispensing/datenschutz/">version allemande</a></p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container container--narrow kn-prose">
+<h2 id="responsable-du-traitement">Responsable du traitement</h2>
+<p><strong>Füll Systembau GmbH</strong><br>Richard-Klinger-Straße 31<br>65510 Idstein, Allemagne<br>Téléphone : +49 (0) 6126 598-0<br>E-mail : <a href="mailto:info@fuell-dispensing.com">info@fuell-dispensing.com</a></p>
+<p>Vous trouverez d’autres informations dans nos <a href="/fuell-process.github.io/fuell-dispensing/fr/mentions-legales/">mentions légales</a>.</p>
+<h2 id="d-l-gu-la-protection-des-donn-es">Délégué à la protection des données</h2>
+<p>Pour toute question relative à la protection des données, vous pouvez contacter notre délégué à la protection des données :</p>
+<p>M. Omar Friha<br>OBF IT-Solutions GmbH &amp; Co. KG<br>Sandweg 40<br>65604 Elz, Allemagne<br>Téléphone : +49 6431 288 7528<br>E-mail : <a href="mailto:Datenschutz@fuell-dispensing.com">Datenschutz@fuell-dispensing.com</a></p>
+<h2 id="g-n-ralit-s">Généralités</h2>
+<p>Nous traitons vos données personnelles de manière confidentielle, conformément aux dispositions légales en matière de protection des données, en particulier le Règlement général sur la protection des données (RGPD), et à la présente politique de confidentialité. Vous pouvez utiliser notre site sans fournir de données personnelles.</p>
+<p>Ce site n’utilise <strong>aucun cookie</strong>, aucun service d’analyse ou de suivi et aucun service publicitaire. Les polices et les images sont chargées depuis notre propre serveur.</p>
+<h2 id="mise-disposition-du-site-et-fichiers-journaux-du-serveur">Mise à disposition du site et fichiers journaux du serveur</h2>
+<p>Lorsque vous consultez le site, votre navigateur transmet automatiquement des informations au serveur de notre hébergeur, qui agit pour notre compte :</p>
+<ul class="kn-list"><li>type et version du navigateur</li><li>système d’exploitation utilisé</li><li>URL de référence</li><li>nom d’hôte ou adresse IP de l’ordinateur</li><li>heure de la requête</li></ul>
+<p>Ces données sont techniquement nécessaires pour afficher le site et en garantir la sécurité. La base juridique est l’art. 6, par. 1, point f) du RGPD (intérêt légitime à un site sûr et fonctionnel). Ces données ne sont pas croisées avec d’autres sources.</p>
+<h2 id="chiffrement-ssl-tls">Chiffrement SSL/TLS</h2>
+<p>Pour des raisons de sécurité et pour protéger la transmission de contenus confidentiels, comme vos demandes et candidatures, ce site utilise un chiffrement SSL/TLS. Vous reconnaissez une connexion chiffrée à « https:// » dans la barre d’adresse et au symbole de cadenas de votre navigateur.</p>
+<h2 id="formulaire-de-contact">Formulaire de contact</h2>
+<p>Lorsque vous nous envoyez une demande via le formulaire de contact, nous traitons votre nom, votre adresse e-mail, votre message et le sujet choisi ainsi que, le cas échéant, votre entreprise et votre numéro de téléphone. Les données sont enregistrées sur notre serveur et transmises par e-mail à notre équipe afin de traiter votre demande et d’éventuelles questions complémentaires. Vous recevez un accusé de réception automatique à l’adresse e-mail indiquée.</p>
+<p>La base juridique est l’art. 6, par. 1, point b) du RGPD lorsque votre demande vise un contrat ou des mesures précontractuelles, sinon l’art. 6, par. 1, point f) du RGPD (intérêt légitime à répondre aux demandes). Les demandes sont supprimées automatiquement du serveur web au plus tard après 12 mois, sauf obligations légales de conservation. Nous ne transmettons pas ces données à des tiers sans votre consentement.</p>
+<h2 id="candidatures-via-le-site">Candidatures via le site</h2>
+<p>Lorsque vous postulez via notre formulaire en ligne, nous traitons vos informations (nom, adresse e-mail, numéro de téléphone, réponses aux questions sur le poste, votre message) et les documents téléchargés. La candidature est enregistrée sur notre serveur et transmise par e-mail au service responsable du poste. Vous recevez un accusé de réception automatique.</p>
+<p>La base juridique est le § 26 de la loi fédérale allemande sur la protection des données (BDSG) en liaison avec l’art. 88 du RGPD ainsi que l’art. 6, par. 1, point b) du RGPD (préparation d’une relation de travail). Les candidatures sont supprimées automatiquement du serveur web au plus tard après 6 mois. Si une relation de travail est conclue, les données sont traitées pour l’exécution de cette relation.</p>
+<h2 id="protection-des-formulaires-contre-les-abus">Protection des formulaires contre les abus</h2>
+<p>Pour protéger les formulaires contre les envois automatisés en masse, nous enregistrons brièvement une valeur de contrôle irréversible (hachage) de votre adresse IP lors de l’envoi. Cette valeur est supprimée au plus tard après 24 heures. La base juridique est l’art. 6, par. 1, point f) du RGPD (intérêt légitime à la sécurité du site).</p>
+<h2 id="vid-os-youtube">Vidéos YouTube</h2>
+<p>Sur certaines pages, nous intégrons des vidéos YouTube. Le fournisseur est Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlande. Les vidéos ne sont chargées que si vous avez choisi « Tout accepter » ou activé « Médias externes (YouTube) » dans les paramètres de confidentialité et lancez une vidéo – aucune connexion à YouTube n’est établie auparavant. Nous utilisons le mode de confidentialité renforcé (youtube-nocookie.com).</p>
+<p>Lors du chargement, des données telles que votre adresse IP et la page consultée sont transmises à YouTube ; un transfert vers les États-Unis peut avoir lieu. Si vous êtes connecté à YouTube, YouTube peut associer la consultation à votre compte. La base juridique est votre consentement (art. 6, par. 1, point a) du RGPD), que vous pouvez retirer à tout moment via « Paramètres de confidentialité » en bas de chaque page. Plus d’informations dans la <a href="https://policies.google.com/privacy?hl=fr">politique de confidentialité de Google</a>.</p>
+<h2 id="param-tres-de-confidentialit-et-enregistrement-de-votre-choix">Paramètres de confidentialité et enregistrement de votre choix</h2>
+<p>Lors de votre première visite, nous vous demandons si les médias externes (YouTube) peuvent être chargés. Vous pouvez choisir « Tout accepter », « Uniquement nécessaires » ou décider vous-même sous « Paramètres » ; fermer l’avis équivaut à « Uniquement nécessaires ». Votre choix est enregistré avec la date uniquement dans votre navigateur (stockage local, pas de cookie) et ne nous est pas transmis. Cela est nécessaire pour ne pas vous redemander à chaque page (§ 25, al. 2, n° 2 de la loi allemande TDDDG). Nous vous redemandons après 12 mois. Vous pouvez modifier votre choix à tout moment via « Paramètres de confidentialité » en bas de chaque page ou le supprimer dans les paramètres de votre navigateur.</p>
+<h2 id="liens-vers-d-autres-sites">Liens vers d’autres sites</h2>
+<p>Nos pages contiennent des liens vers d’autres fournisseurs, par exemple notre chaîne YouTube. Des données ne sont transmises au fournisseur concerné que si vous suivez un tel lien ; sa politique de confidentialité s’applique alors.</p>
+<h2 id="vos-droits">Vos droits</h2>
+<p>Vous avez à tout moment le droit :</p>
+<ul class="kn-list"><li><strong>Accès :</strong> aux données vous concernant que nous conservons (art. 15 RGPD)</li><li><strong>Rectification :</strong> des données inexactes (art. 16 RGPD)</li><li><strong>Effacement :</strong> de vos données (art. 17 RGPD)</li><li><strong>Limitation du traitement :</strong> (art. 18 RGPD)</li><li><strong>Portabilité des données :</strong> (art. 20 RGPD)</li><li><strong>Opposition :</strong> au traitement fondé sur l’art. 6, par. 1, point f) du RGPD (art. 21 RGPD)</li><li><strong>Retrait du consentement :</strong> avec effet pour l’avenir (art. 7, par. 3 RGPD)</li></ul>
+<p>Pour exercer ces droits, utilisez les coordonnées ci-dessus ou contactez notre délégué à la protection des données.</p>
+<p>Vous avez également le droit d’introduire une réclamation auprès d’une autorité de contrôle. L’autorité compétente pour nous est le Commissaire à la protection des données et à la liberté d’information du Land de Hesse (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit), Wiesbaden.</p>
+<h2 id="opposition-aux-e-mails-publicitaires">Opposition aux e-mails publicitaires</h2>
+<p>Nous nous opposons à l’utilisation des coordonnées publiées dans les mentions légales pour l’envoi de publicités et de documents d’information non sollicités. Nous nous réservons expressément le droit d’engager des poursuites en cas d’envoi non sollicité de publicités, par exemple par spam.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <img src="/fuell-process.github.io/fuell-dispensing/assets/img/fuell-dispensing-logo.png" width="256" height="70" alt="FÜLL Dispensing Systems" loading="lazy">
+        <address>Füll Systembau GmbH<br>Richard-Klinger-Straße 31<br>65510 Idstein, Allemagne</address>
+        <p><span class="footer__label">Standard</span><a href="tel:+4961265980">+49 6126 598-0</a><br><a href="mailto:info@fuell-dispensing.com">info@fuell-dispensing.com</a></p>
+        <p><span class="footer__label">Service</span><a href="tel:+49612659822">+49 6126 598-22</a><br><a href="mailto:service@fuell-dispensing.com">service@fuell-dispensing.com</a><br><span class="footer__hours">Lun–jeu 7 h–16 h, ven 7 h–13 h (HEC)</span></p>
+        <p><a href="https://fuell-process.com/">Une entreprise du Füll Process Group</a></p>
+      </div>
+      <nav class="footer__map" aria-label="Sitemap"><div class="fcol"><p class="fcol__title"><a href="/fuell-process.github.io/fuell-dispensing/fr/installations-de-dosage/">Produits et prestations</a></p><ul><li><a href="/fuell-process.github.io/fuell-dispensing/fr/installations-de-dosage/">Installations de dosage</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/vannes-de-dosage/">Vannes de dosage</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/schemas/">Installations en schéma</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/logiciel-de-dosage/">Logiciel de dosage</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/agitateurs/">Agitateurs</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/peripheriques/">Périphériques</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/systemes-de-stockage/">Systèmes de stockage</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/ingenierie/">Ingénierie</a></li></ul></div><div class="fcol"><p class="fcol__title"><a href="/fuell-process.github.io/fuell-dispensing/fr/marches/">Marchés</a></p><ul><li><a href="/fuell-process.github.io/fuell-dispensing/fr/marches/impression-emballage/">Impression et emballage</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/marches/peintures-vernis/">Peintures et vernis</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/marches/chimie/">Chimie</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/marches/cosmetique-pharmacie/">Cosmétique, pharma, alimentaire</a></li></ul></div><div class="fcol"><p class="fcol__title"><a href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/">Entreprise</a></p><ul><li><a href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/#gruppe">Sites</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/#historie">Historique</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/#staerken">Forces et valeurs</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/references/">Références</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/references/#fallstudien">Études de cas</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/entreprise/#zertifizierungen">Certifications</a></li></ul></div><div class="fcol"><p class="fcol__title">Infos</p><ul><li><a href="/fuell-process.github.io/fuell-dispensing/fr/guide/">Guides (DE)</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/glossaire/">Glossaire (DE)</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/videos/">Vidéos</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/telechargements/">Téléchargements</a></li><li><a href="https://www.youtube.com/channel/UCuraxCQK4nHG1uWadnqBxdQ" target="_blank" rel="noopener">Chaîne YouTube <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li></ul></div><div class="fcol"><p class="fcol__title"><a href="/fuell-process.github.io/fuell-dispensing/fr/contact/">Contact</a></p><ul><li><a href="/fuell-process.github.io/fuell-dispensing/fr/contact/">Formulaire de contact</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/fr/contact/#service">Service</a></li></ul></div></nav>
+    </div>
+    <div class="container footer__bottom"><span>© 2026 Füll Systembau GmbH</span>
+      <nav class="footer__links" aria-label="Mentions légales"><a href="/fuell-process.github.io/fuell-dispensing/fr/mentions-legales/">Mentions légales</a><a href="/fuell-process.github.io/fuell-dispensing/fr/confidentialite/">Protection des données</a><a href="/fuell-process.github.io/fuell-dispensing/en/terms/">CGV</a><button class="footer__consent" type="button" data-consent-open>Paramètres de confidentialité</button></nav></div>
+  </footer>
+  <div class="consent" id="consent" role="dialog" aria-modal="false" aria-labelledby="consent-t" aria-describedby="consent-x" hidden>
+    <button class="consent__x" type="button" data-consent="none" aria-label="Fermer – uniquement nécessaires" title="Fermer – uniquement nécessaires"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <p class="consent__title" id="consent-t">Paramètres de confidentialité</p>
+    <p class="consent__text" id="consent-x">Nous n’utilisons ni cookies ni suivi. Les médias externes comme les vidéos YouTube ne sont chargés qu’avec votre accord – des données comme votre adresse IP sont alors transmises au fournisseur. Vous pouvez modifier votre choix à tout moment en bas de chaque page.</p>
+    <div class="consent__prefs" id="consent-prefs" hidden>
+      <div class="consent__row"><div><strong>Nécessaires</strong><span>Indispensables au fonctionnement du site : protection des formulaires contre les abus et enregistrement de votre choix dans ce navigateur.</span></div><span class="consent__always">Toujours actifs</span></div>
+      <div class="consent__row"><label for="consent-yt"><strong>Médias externes (YouTube)</strong><span>Les vidéos sont chargées depuis YouTube (Google). Des données comme votre adresse IP sont transmises à Google, y compris vers les États-Unis.</span></label><input class="consent__switch" type="checkbox" role="switch" id="consent-yt"></div>
+    </div>
+    <div class="consent__btns">
+      <button class="btn consent__btn" type="button" data-consent="none">Uniquement nécessaires</button>
+      <button class="btn consent__btn consent__btn--alt" type="button" data-consent-prefs aria-expanded="false" aria-controls="consent-prefs">Paramètres</button>
+      <button class="btn consent__btn consent__btn--alt" type="button" data-consent="save" hidden>Enregistrer la sélection</button>
+      <button class="btn consent__btn" type="button" data-consent="all">Tout accepter</button>
+    </div>
+    <p class="consent__links"><a href="/fuell-process.github.io/fuell-dispensing/fr/confidentialite/">Politique de confidentialité</a> · <a href="/fuell-process.github.io/fuell-dispensing/fr/mentions-legales/">Mentions légales</a></p>
+  </div>
+  <script src="/fuell-process.github.io/fuell-dispensing/assets/js/site.js?v=0f3649e9" defer></script>
+  <script src="/fuell-process.github.io/fuell-dispensing/assets/js/search.js?v=61a29fe3" defer></script>
+</body>
+</html>

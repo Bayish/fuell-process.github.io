@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow">
+  <style>html.fpg-locked body{display:none!important}html.fpg-denied body>*:not(.fpg-deny){display:none!important}.fpg-deny{font:16px/1.6 system-ui,sans-serif;max-width:520px;margin:18vh auto;padding:0 24px;color:#1b1f23}.fpg-deny button{margin-top:16px;padding:10px 18px;font:inherit;cursor:pointer}</style>
+  <script>
+  /* Preview access check – simple browser prompt, not real security. */
+  (function () {
+    var H = '9a2ebb00508dfcb446b7c845bf572ad95cef7db6b07c463ba793637099b58980', K = 'fpg-preview', root = document.documentElement;
+    try { if (sessionStorage.getItem(K) === H) return; } catch (e) {}
+    root.classList.add('fpg-locked');
+    function deny() {
+      function show() {
+        root.classList.remove('fpg-locked'); root.classList.add('fpg-denied');
+        var d = document.createElement('div'); d.className = 'fpg-deny';
+        d.innerHTML = '<h1 style="font-size:24px">Geschützte Vorschau / Protected preview</h1><p>Benutzername oder Passwort falsch. / Wrong username or password.</p><button type="button">Erneut versuchen / Try again</button>';
+        d.querySelector('button').onclick = function () { location.reload(); };
+        document.body.insertBefore(d, document.body.firstChild);
+      }
+      if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+    }
+    var u = window.prompt('Geschützte Vorschau – Benutzername / Protected preview – username:');
+    if (u === null) return deny();
+    var p = window.prompt('Passwort / Password:');
+    if (p === null) return deny();
+    if (!(window.crypto && crypto.subtle)) return deny();
+    crypto.subtle.digest('SHA-256', new TextEncoder().encode(u.trim() + ':' + p)).then(function (buf) {
+      var h = Array.prototype.map.call(new Uint8Array(buf), function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
+      if (h === H) { try { sessionStorage.setItem(K, H); } catch (e) {} root.classList.remove('fpg-locked'); }
+      else deny();
+    }, deny);
+  })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AGB | Füll Systembau</title>
+  <meta name="description" content="Allgemeine Geschäftsbedingungen und Exportbedingungen der Füll Systembau GmbH, Idstein.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Füll Systembau">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://bayish.github.io/fuell-process.github.io/fuell-dispensing/agb/">
+  <meta property="og:title" content="AGB | Füll Systembau">
+  <meta property="og:description" content="Allgemeine Geschäftsbedingungen und Exportbedingungen der Füll Systembau GmbH, Idstein.">
+  <meta property="og:image" content="https://bayish.github.io/fuell-process.github.io/fuell-dispensing/assets/img/dosieranlage-dosierzentrum.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/fuell-process.github.io/fuell-dispensing/assets/img/favicon-32.png?v=691ca975" sizes="32x32" type="image/png">
+  <link rel="icon" href="/fuell-process.github.io/fuell-dispensing/assets/img/favicon-192.png?v=c9fe9f39" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/fuell-process.github.io/fuell-dispensing/assets/img/apple-touch-icon.png?v=e8b2a5eb">
+  <link rel="preload" href="/fuell-process.github.io/fuell-dispensing/assets/fonts/montserrat-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fuell-process.github.io/fuell-dispensing/assets/fonts/pt-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fuell-process.github.io/fuell-dispensing/assets/fonts/montserrat-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fuell-process.github.io/fuell-dispensing/assets/css/site.css?v=2754149f">
+  <link rel="stylesheet" href="/fuell-process.github.io/fuell-dispensing/assets/css/knowledge.css?v=6ceba060">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://fuell-dispensing.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Allgemeine Geschäftsbedingungen",
+          "item": "https://fuell-dispensing.com/agb/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+  <div class="topbar"><div class="container topbar__in">
+    <a class="topbar__phone" href="tel:+4961265980"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>Telefon: +49 6126 598-0</span></a>
+    <details class="langs"><summary><span class="vh">Sprache: </span><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span aria-hidden="true">DE</span><span class="vh">Deutsch</span></summary><ul><li><a href="/fuell-process.github.io/fuell-dispensing/agb/" hreflang="de" lang="de" title="Deutsch" aria-current="true"><span aria-hidden="true">DE</span><span class="vh">Deutsch</span></a></li><li><a href="/fuell-process.github.io/fuell-dispensing/en/terms/" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="vh">English</span></a></li><li><span class="langs__na" lang="fr" aria-disabled="true" title="Français: Die AGB gibt es nur auf Deutsch und Englisch."><span aria-hidden="true">FR</span><span class="vh">Français</span></span></li><li><span class="langs__na" lang="es" aria-disabled="true" title="Español: Die AGB gibt es nur auf Deutsch und Englisch."><span aria-hidden="true">ES</span><span class="vh">Español</span></span></li><li><span class="langs__na" lang="tr" aria-disabled="true" title="Türkçe: Die AGB gibt es nur auf Deutsch und Englisch."><span aria-hidden="true">TR</span><span class="vh">Türkçe</span></span></li><li class="langs__note">Die AGB gibt es nur auf Deutsch und Englisch.</li></ul></details>
+  </div></div>
+  <header class="header">
+    <div class="container header__in">
+      <a class="brand" href="/fuell-process.github.io/fuell-dispensing/" aria-label="Füll Systembau"><img src="/fuell-process.github.io/fuell-dispensing/assets/img/fuell-dispensing-logo.png" width="256" height="70" alt="FÜLL Dispensing Systems"></a>
+      <nav class="nav" id="nav" aria-label="Navigation"><ul class="menu"><li class="menu__item"><a class="menu__top" href="/fuell-process.github.io/fuell-dispensing/dosieranlagen/">Produkte &amp; Leistungen</a><button class="menu__toggle" type="button" aria-expanded="false" aria-controls="sub0" aria-label="Untermenü: Produkte &amp; Leistungen"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="menu__sub" id="sub0"><li><a href="/fuell-process.github.io/fuell-dispensing/dosieranlagen/">Übersicht: Produkte &amp; Leistungen</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/dosieranlagen/">Dosieranlagen</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/dosierventile/">Dosierventile</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/anlagenschema/">Anlagen im Schema</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/dosiersoftware/">Dosiersoftware</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/ruehrwerke/">Rührwerke</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/peripherie/">Peripherie</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/lagersysteme/">Lagersysteme</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/engineering/">Engineering</a></li></ul></li><li class="menu__item"><a class="menu__top" href="/fuell-process.github.io/fuell-dispensing/maerkte/">Märkte</a><button class="menu__toggle" type="button" aria-expanded="false" aria-controls="sub1" aria-label="Untermenü: Märkte"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="menu__sub" id="sub1"><li><a href="/fuell-process.github.io/fuell-dispensing/maerkte/">Übersicht: Märkte</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/maerkte/druck-verpackung/">Druck &amp; Verpackung</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/maerkte/farben-lacke/">Farbe &amp; Lack</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/maerkte/chemie/">Chemie</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/maerkte/kosmetik-pharma/">Kosmetik, Pharma, Food</a></li></ul></li><li class="menu__item"><a class="menu__top" href="/fuell-process.github.io/fuell-dispensing/unternehmen/">Unternehmen</a><button class="menu__toggle" type="button" aria-expanded="false" aria-controls="sub2" aria-label="Untermenü: Unternehmen"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="menu__sub" id="sub2"><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/">Übersicht: Unternehmen</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/#gruppe">Standorte</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/#historie">Historie</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/#staerken">Stärken &amp; Werte</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/referenzen/">Referenzen</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/referenzen/#fallstudien">Fallbeispiele</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/#zertifizierungen">Zertifizierungen</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/stellenangebote/">Stellenangebote</a></li></ul></li><li class="menu__item"><span class="menu__top">Info</span><button class="menu__toggle" type="button" aria-expanded="false" aria-controls="sub3" aria-label="Untermenü: Info"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="menu__sub" id="sub3"><li><a href="/fuell-process.github.io/fuell-dispensing/ratgeber/">Ratgeber</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/glossar/">Glossar</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/videos/">Videos</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/downloads/">Downloads</a></li><li><a href="https://www.youtube.com/channel/UCuraxCQK4nHG1uWadnqBxdQ" target="_blank" rel="noopener">YouTube-Kanal <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li></ul></li><li class="menu__item"><a class="menu__top" href="/fuell-process.github.io/fuell-dispensing/kontakt/">Kontakt</a><button class="menu__toggle" type="button" aria-expanded="false" aria-controls="sub4" aria-label="Untermenü: Kontakt"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="menu__sub" id="sub4"><li><a href="/fuell-process.github.io/fuell-dispensing/kontakt/">Übersicht: Kontakt</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/kontakt/">Kontaktformular</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/kontakt/#service">Service</a></li></ul></li></ul></nav>
+      <button class="header__search" type="button" aria-haspopup="dialog" aria-label="Suchen" title="Suchen"
+        data-src="/fuell-process.github.io/fuell-dispensing/search/de.json?v=mx33m509" data-labels="{&quot;open&quot;:&quot;Suchen&quot;,&quot;placeholder&quot;:&quot;Ratgeber und Glossar durchsuchen …&quot;,&quot;hint&quot;:&quot;Zum Beispiel: Viskosität, ATEX, Rührwerk, Retrofit&quot;,&quot;none&quot;:&quot;Keine Treffer – bitte einen anderen Begriff versuchen.&quot;,&quot;count&quot;:&quot;{n} Treffer&quot;,&quot;ratgeber&quot;:&quot;Ratgeber&quot;,&quot;glossar&quot;:&quot;Glossar&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;error&quot;:&quot;Die Suche ist gerade nicht verfügbar.&quot;}"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <a class="btn btn--red header__cta" href="/fuell-process.github.io/fuell-dispensing/kontakt/">Anfrage stellen</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="kn-head kn-head--hub">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/fuell-process.github.io/fuell-dispensing/">Start</a></li><li aria-current="page">Allgemeine Geschäftsbedingungen</li></ol></nav>
+        <h1>Allgemeine Geschäftsbedingungen</h1>
+        
+      </div>
+    </section>
+    <section class="section">
+      <div class="container container--narrow kn-prose">
+<h2 id="1-angebote">1 Angebote</h2>
+<p>Angebote der Firma FÜLL Systembau GmbH sind freibleibend und unverbindlich.</p>
+<h2 id="2-unterlagen">2 Unterlagen</h2>
+<p>Die Firma FÜLL Systembau GmbH behält sich das Eigentums und Urheberrecht an allen Angeboten bzw. beigelegten Unterlagen, wie z.B. Zeichnungen, Muster, Prospekte usw. vor. Auch dürfen sie weder Dritten Personen noch Konkurrenzfirmen vorgelegt werden. Unterlagen wie Zeichnungen, Beschreibungen, Abbildungen, Prospekte usw. sind nur annähernd maßgebend und unverbindlich, soweit sie nicht ausdrücklich von FÜLL Systembau GmbH als verbindlich bezeichnet werden. Wo es im Sinne des technischen Fortschrittes unter Berücksichtigung der Interessen von FÜLL Systembau GmbH angezeigt ist, behält sich FÜLL Systembau GmbH entsprechende, für den Besteller zumutbare Änderungen vor.</p>
+<h2 id="3-vertragsbedingungen">3 Vertragsbedingungen</h2>
+<p>Mündliche, fernmündliche Vereinbarungen und Nebenabreden mit FÜLL Systembau GmbH, insbesondere die, welche von unseren allgemeinen Geschäftsbedingungen bzw. Exportbedingungen abweichen, bedürfen einer schriftlichen Bestätigung durch FÜLL Systembau GmbH. Bei Annahme eines Auftrages werden die allgemeinen Geschäftsbedingungen bzw. Exportbedingungen der FÜLL Systembau GmbH Bestandteil des entsprechenden Kaufvertrages. Sie gelten auch, wenn die Einkaufsbedingungen des Käufers etwas anderes vorsehen und FÜLL Systembau GmbH mitgeteilt wurden. Jeder Auftrag bedarf zu seiner Wirksamkeit der schriftlichen Auftragsbestätigung durch FÜLL Systembau GmbH. Für FÜLL Systembau GmbH rechtlich bindend sind nur Bestandteile, die in deren Auftragsbestätigung oder deren Nachträgen aufgeführt sind. Vertragsgrundlage ist das Deutsche „HGB“ und „BGB“.</p>
+<h2 id="4-lieferung">4 Lieferung</h2>
+<p>Für die Einhaltung von Lieferfristen übernimmt FÜLL Systembau GmbH keine Gewähr, soweit die Einhaltung nicht schriftlich zugesagt wurde. Die Lieferfrist beginnt mit der Absendung der Auftragsbestätigung, jedoch nicht vor der Übergabe der vom Besteller zu beschaffenden Unterlagen, Genehmigungen, Freigaben sowie vor Eingang einer vereinbarten Anzahlung. Die Lieferungen erfolgen ab Lieferwerk. Das Versandrisiko trägt in vollem Umfang der Käufer. Die Versandart behält sich FÜLL Systembau GmbH in jedem Falle vor, soweit nicht schriftliche Sondervereinbarungen getroffen sind. Der Abschluss etwaiger Transport- und sonstiger Versicherungen bleibt dem Käufer überlassen. Die Lieferpflicht der FÜLL Systembau GmbH gilt in vollem Umfang als erfüllt, sobald die Ware das Lieferwerk verlassen hat oder der Bahn bzw. einem Spediteur übergeben worden ist. Mit der Übergabe an den Spediteur oder Frachtführer, jedoch spätestens mit dem Verlassen des Werkes, geht die Gefahr auf den Besteller über. Höhere Gewalt, wie z.B. Betriebsstörungen, Rohstoffmangel, Unterlieferantenverzug, Verkehrsstörungen, Verfügungen von hoher Hand usw. befreit FÜLL Systembau GmbH für die Dauer der Störung und dem Umfang Ihrer Auswirkungen von der Lieferverpflichtung, ohne das dem Käufer ein Recht auf Schadensersatz zusteht. Versand und Verpackungskosten gehen zu Lasten des Käufers. Für die Auslegung der Handelsklauseln gelten die INCOTERMS in der bei Vertragsabschluss jeweils gültigen Fassung. Transportmittel und Transportwege sind der Wahl durch FÜLL Systembau GmbH überlassen. Gleiches gilt für die Auswahl des Spediteurs oder Frachtführers. FÜLL Systembau GmbH ist berechtigt, Teillieferungen durchzuführen und diese zu berechnen. Wird der Versand auf Wunsch des Bestellers verzögert, so werden ihm, beginnend 14 Tage nach Anzeige der Versandbereitschaft, die durch die Lagerung entstandenen Kosten, bei Lagerung im Werk des Lieferers oder eines Beauftragen mindestens 0,5% v. H. des Rechnungsbetrages für jeden Monat berechnet. Angelieferte Gegenstände sind auch dann entgegenzunehmen, wenn sie unwesentliche Mängel aufweisen; die Rechte aus Art. IV (Preise und Bezahlung) bleiben unberührt.</p>
+<h2 id="5-maengelruege">5 Mängelrüge</h2>
+<p>Etwaige Qualitäts- und Quantitätsmängel sind unverzüglich nach Empfang der Ware vom Käufer anzuzeigen. Bei begründetem, ordnungsgemäß gerügten Mängeln ist FÜLL Systembau GmbH lediglich verpflichtet, die gelieferte Ware umzutauschen oder, falls dies für FÜLL Systembau GmbH nicht möglich ist, sie zurückzunehmen und den Kaufpreis zu erstatten. Sollte bei Verwendung der gelieferten Ware eine unsachgemäße Behandlung vorliegen, so entfällt jede Haftung von FÜLL Systembau GmbH. Beanstandungen sind der FÜLL Systembau GmbH unverzüglich, bei offenen Mängeln spätestens innerhalb von 8 Tagen nach Warenerhalt, unter Angabe aller notwendigen Einzelheiten wie Teile-, Rechnungs- und Lieferscheinnummer und Art der Störung anzuzeigen.</p>
+<h2 id="6-gewaehrleistung-haftung-bei-falschlieferung">6 Gewährleistung, Haftung bei Falschlieferung</h2>
+<p>Für Mängel der Lieferungen, einschließlich des Fehlens zugesicherter Eigenschaften, leistet FÜLL Systembau GmbH wie folgt Gewähr: FÜLL Systembau GmbH wird mangelhafte Liefergegenstände nach eigener Wahl nachbessern oder zurücknehmen und durch einwandfreie Liefergegenstände ersetzen. Mangelhafte Lieferungen wird FÜLL Systembau GmbH nach ihrer Wahl entweder nachbessern oder neu erbringen. Auswechsel-, Transport-, beschleunigende Versendung, z.B. Express, Luftfracht oder sonstige Kosten, sind vom Besteller zu übernehmen. Nur in dringenden Fällen der Gefährdung der Betriebssicherheit hat der Besteller nach vorheriger Zustimmung der FÜLL Systembau GmbH das Recht, den Mangel selbst oder durch Dritte beseitigen zu lassen und von FÜLL Systembau GmbH auf Nachweis der durchgeführten Arbeiten Ersatz angemessener Kosten zu verlangen, es sei denn, FÜLL Systembau GmbH verpflichtet sich auf Anzeige des Bestellers, den Mangel selbst rechtzeitig zu beheben. Kommt FÜLL Systembau GmbH mit der Nachbesserung, Ersatzlieferung oder Neuerbringung in Verzug, so kann der Besteller nach dem fruchtlosen Ablauf einer von ihm schriftlich gesetzten, angemessenen Nachbesserungsfrist, Minderung der Vergütung oder Wandlung verlangen. Ist auch der übrige Teil des Auftrages für ihn nicht verwendbar, so ist er zum Rücktritt vom gesamten Vertrag berechtigt. Die vorstehenden Rechte bestehen auch in sonstigen Fällen des Fehlschlagens der Nachbesserung, der Ersatzlieferung oder der Neuerbringung. Für weitergehende Ansprüche, insbesondere Schadensersatzansprüche wie z.B. Produktionsausfallkosten, Entsorgungskosten Schäden die nicht am Liefergegenstand selbst entstanden sind usw. kann FÜLL Systembau GmbH nicht in Haftung genommen werden.</p>
+<p><strong>Folgende Einschränkungen sind zu beachten:</strong></p>
+<ul class="kn-list"><li>Die Gewährleistung bezieht sich nicht auf natürliche Abnutzung; dies gilt insbesondere für Dichtungen und sonstige Verschleißteile. Sie ist weiterhin ausgeschlossen, soweit Mängel auf unsachgemäßer Behandlung, Bedienung oder ungeeignete Betriebsmittel, unzureichender Wartung oder Instandhaltung, unsachgemäßen, kundenseitig vorgenommenen Installationen oder sonstigen Eingriffen des Bestellers oder Dritter beruhen.</li><li>Der Gewährleistungsanspruch verjährt innerhalb von 12 Monaten nach Probebetrieb, spätestens aber binnen 15 Monaten nach Lieferung durch FÜLL Systembau GmbH.</li><li>Für nachgebesserte Teile, Ersatzlieferung oder Neuerbringung leistet FÜLL Systembau GmbH in gleicher Weise Gewähr, wie für die ursprüngliche Lieferung. Dieser Gewährleistungsanspruch erlischt 3 Monate nach Abschluss der Nachbesserung, Ersatzlieferung oder Neuerbringung, jedoch nicht vor Ablauf der ursprünglichen Verjährungsfrist.</li><li>Weitergehende Rechte aufgrund von Mängeln sind ausgeschlossen; dies gilt insbesondere für vertragliche oder außervertragliche Ansprüche auf Ersatz von Schäden, die nicht am Liefergegenstand selbst entstanden sind. Dieser Haftungsausschluss gilt nicht bei Vorsatz oder grober Fahrlässigkeit von gesetzlichen Vertretern oder leitenden Angestellten der FÜLL Systembau GmbH soweit FÜLL Systembau GmbH nach dem Produkthaftungsgesetz zwingend haftet. Er gilt auch nicht beim Fehlen von zugesicherten Eigenschaften, wenn die Zusicherung gerade bezweckt, den Besteller gegen die eingetretenen Schäden abzusichern.</li><li>Erweist sich eine Mängelrüge als unberechtigt, so ersetzt der Besteller der FÜLL Systembau GmbH alle Aufwendungen, die FÜLL Systembau GmbH durch diese entstanden sind.</li><li>Zusätzlich entfällt jeglicher Gewährleistungsanspruch bei Verletzung (Öffnung) der von FÜLL Systembau GmbH oder unserer Unterlieferanten angebrachten Garantiesiegel gleich welcher Art.</li><li>Die vorstehenden Bestimmungen gelten entsprechend, wenn anstatt der vertraglich vereinbarten andere Liefergegenstände geliefert werden (Falschlieferung).</li></ul>
+<h2 id="7-zahlung">7 Zahlung</h2>
+<p>Rechnungen der FÜLL Systembau GmbH sind, wenn nichts anderes vereinbart wurde, 14 Tage nach Rechnungsstellung ohne Abzug zahlbar. Bei Überschreiten der Zahlungsfrist werden handelsübliche Verzugszinsen belastet, die nach Aufgabe sofort zu zahlen sind. Vor Bezahlung fälliger Rechnungsbeträge ist FÜLL Systembau GmbH zu keiner weiteren Lieferung verpflichtet. Wechsel werden zahlungshalber nur aufgrund ausdrücklicher Vereinbarung und unter Berechnung sämtlicher hiermit verbundener Kosten angenommen. Die Aufrechnung mit bestrittenen Gegenforderungen ist unzulässig.</p>
+<h2 id="8-eigentumsvorbehalt">8 Eigentumsvorbehalt</h2>
+<p>Die von FÜLL Systembau GmbH gelieferte Ware bleibt bis zur vollständigen Bezahlung aller Forderungen von FÜLL Systembau GmbH nebst Kosten und Zinsen solange Eigentum der FÜLL Systembau GmbH, bis sich kein Saldo mehr zu Lasten des Käufers ergibt und keine Wechselverpflichtung des Käufers mehr besteht. Eine Verpfändung oder Sicherheitsübereignung der unter Eigentumsvorbehalt gelieferten Ware ist dem Käufer verboten. Über Pfändung, Konkurseröffnung oder sonstigen rechtserheblichen Ereignissen, welche die Rechte der FÜLL Systembau GmbH beeinträchtigen können, hat der Käufer FÜLL Systembau GmbH unverzüglich in Kenntnis zu setzen.</p>
+<h2 id="9-ruecktritt-vom-kaufvertrag">9 Rücktritt vom Kaufvertrag</h2>
+<p>FÜLL Systembau GmbH ist zum fristlosen Rücktritt berechtigt:</p>
+<ul class="kn-list"><li>wenn FÜLL Systembau GmbH nach Vertragsabschluss ungünstige Nachrichten über die Zahlungsfähigkeit des Käufers zugehen,</li><li>wenn nach Vertragsabschluss das gewerbliche Unternehmen des Käufers auf einen anderen Inhaber übergeht,</li><li>wenn der Käufer mit der Bezahlung früherer Lieferungen in Verzug gerät.</li></ul>
+<h2 id="10-verletzung-von-schutzrechten">10 Verletzung von Schutzrechten</h2>
+<p>Bei Gegenständen, die nach vom Besteller eingesandten Zeichnungen oder Skizzen angefertigt werden, haftet FÜLL Systembau GmbH nicht für etwaige Verletzungen von Schutzrechten. Falls FÜLL Systembau GmbH hieraus von Dritten in Anspruch genommen wird, hat der Besteller FÜLL Systembau GmbH in vollem Umfang von derartigen Ansprüchen freizustellen.</p>
+<h2 id="11-allgemeiner-haftungsausschluss">11 Allgemeiner Haftungsausschluss</h2>
+<p>Die Haftung der FÜLL Systembau GmbH richtet sich ausschließlich nach den in den vorstehenden Abschnitten getroffenen Vereinbarungen. Alle dort nicht ausdrücklich zugestandenen Rechte, z.B. auf Rücktritt, Kündigung, Wandlung oder Minderung sowie auf Ersatz von Schäden jeglicher Art, gleich aus welchem Rechtsgrund, insbesondere auch wegen Unmöglichkeit, unerlaubter Handlung, positiver Vertragsverletzung, Verschulden bei Vertragsschluss sind ausgeschlossen. Dieser Haftungsausschluss gilt nicht bei Vorsatz oder grober Fahrlässigkeit von gesetzlichen Vertretern oder leitenden Angestellten unserer Gesellschaft.</p>
+<h2 id="12-haftungsbegrenzung">12 Haftungsbegrenzung</h2>
+<p>Die Haftung seitens der FÜLL Systembau GmbH ist auf maximal 10% des Auftragswertes begrenzt, unabhängig von Anlass und Rechtsgrund. Eine Haftung für Folgeschäden als auch entgangenen Gewinn ist ausgeschlossen.</p>
+<h2 id="13-transportverpackungen">13 Transportverpackungen</h2>
+<p>Soweit der Besteller die für den Transport des Liefergegenstandes verwendete Verpackung nach der Verpackungsverordnung an den Lieferer zurückgibt, trägt der Besteller die Kosten des Rücktransportes und der Verwertung.</p>
+<h2 id="14-teilunwirksamkeit">14 Teilunwirksamkeit</h2>
+<p>Im Falle der Unwirksamkeit einzelner Vertragsbestimmungen bleiben die übrigen verbindlich.</p>
+<h2 id="15-anerkennung-der-verkaufs-und-lieferbedingungen">15 Anerkennung der Verkaufs- und Lieferbedingungen</h2>
+<p>Alle FÜLL Systembau GmbH erteilten Aufträge gelten als Anerkennung der vorstehenden Bedingungen und verpflichten den Besteller diese einzuhalten.</p>
+<h2 id="16-erfuellungsort-und-gerichtsstand">16 Erfüllungsort und Gerichtsstand</h2>
+<p>Erfüllungsort und Gerichtsstand für beide Teile ist Idstein.</p>
+<h2 id="17-exportbedingungen">17 Exportbedingungen</h2>
+<p>Alle vorgenannten allgemeinen Geschäftsbedingungen sind auch für den Export in das Ausland gültig. Alle durch den Export zusätzlich entstehenden Kosten wie z. B. Zollkosten, Zollabwicklung, Einfuhrumsatzsteuer, Ausfuhrgebühren usw. gehen zu Lasten des Bestellers. Die Fakturierung der Kosten erfolgt in Euro (€). Vertragsgrundlage ist das Deutsche „HGB“ und “BGB“.</p>
+<p>Der Käufer darf keine Waren, die im Rahmen oder in Verbindung mit diesem Vertrag geliefert werden und unter Artikel 12g der Verordnung (EU) Nr. 833/2014 und 8g der Nr. 765/2006 fallen, direkt oder indirekt an die Russische Föderation oder Belarus verkaufen, exportieren oder wiederexportieren oder für die Nutzung in der Russischen Föderation oder Belarus bereitstellen.</p>
+<p>Der Käufer verpflichtet sich, alle zumutbaren Anstrengungen zu unternehmen, um sicherzustellen, dass der Zweck von Absatz 2 nicht durch Dritte in der weiteren Handelskette, einschließlich möglicher Wiederverkäufer, vereitelt wird.</p>
+<p>Der Käufer wird ein geeignetes Überwachungsmechanismus einrichten und aufrechterhalten, um Verhaltensweisen von Dritten in der weiteren Handelskette, einschließlich möglicher Wiederverkäufer, zu erkennen, die den Zweck von Absatz 2 vereiteln könnten.</p>
+<p>Jede Verletzung von Absatz 2, 3 oder 4 stellt einen wesentlichen Verstoß gegen ein wesentliches Element dieses Vertrages dar, und der Verkäufer ist berechtigt, entsprechende Rechtsmittel zu ergreifen, einschließlich, aber nicht beschränkt auf:</p>
+<ul class="kn-list"><li>Die Kündigung dieses Vertrages und</li><li>eine Strafe in Höhe von 10 % des Gesamtwertes dieses Vertrages oder des Preises der exportierten Waren, je nachdem, welcher Betrag höher ist.</li></ul>
+<p>Der Käufer hat den Verkäufer unverzüglich über etwaige Probleme bei der Anwendung der Absätze 2, 3 oder 4 zu informieren, einschließlich relevanter Aktivitäten von Dritten, die den Zweck von Absatz 1 vereiteln könnten. Der Käufer stellt dem Verkäufer innerhalb von zwei Wochen nach einfacher Anfrage Informationen zur Einhaltung der Verpflichtungen aus den Absätzen 2, 3 und 4 zur Verfügung.</p>
+<p>Stand: Mai 2025<br>FÜLL Systembau GmbH, D-65510 Idstein</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <img src="/fuell-process.github.io/fuell-dispensing/assets/img/fuell-dispensing-logo.png" width="256" height="70" alt="FÜLL Dispensing Systems" loading="lazy">
+        <address>Füll Systembau GmbH<br>Richard-Klinger-Straße 31<br>65510 Idstein, Deutschland</address>
+        <p><span class="footer__label">Zentrale</span><a href="tel:+4961265980">+49 6126 598-0</a><br><a href="mailto:info@fuell-dispensing.com">info@fuell-dispensing.com</a></p>
+        <p><span class="footer__label">Service</span><a href="tel:+49612659822">+49 6126 598-22</a><br><a href="mailto:service@fuell-dispensing.com">service@fuell-dispensing.com</a><br><span class="footer__hours">Mo–Do 7–16 Uhr, Fr 7–13 Uhr</span></p>
+        <p><a href="https://fuell-process.com/">Ein Unternehmen der Füll Process Group</a></p>
+      </div>
+      <nav class="footer__map" aria-label="Sitemap"><div class="fcol"><p class="fcol__title"><a href="/fuell-process.github.io/fuell-dispensing/dosieranlagen/">Produkte &amp; Leistungen</a></p><ul><li><a href="/fuell-process.github.io/fuell-dispensing/dosieranlagen/">Dosieranlagen</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/dosierventile/">Dosierventile</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/anlagenschema/">Anlagen im Schema</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/dosiersoftware/">Dosiersoftware</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/ruehrwerke/">Rührwerke</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/peripherie/">Peripherie</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/lagersysteme/">Lagersysteme</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/engineering/">Engineering</a></li></ul></div><div class="fcol"><p class="fcol__title"><a href="/fuell-process.github.io/fuell-dispensing/maerkte/">Märkte</a></p><ul><li><a href="/fuell-process.github.io/fuell-dispensing/maerkte/druck-verpackung/">Druck &amp; Verpackung</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/maerkte/farben-lacke/">Farbe &amp; Lack</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/maerkte/chemie/">Chemie</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/maerkte/kosmetik-pharma/">Kosmetik, Pharma, Food</a></li></ul></div><div class="fcol"><p class="fcol__title"><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/">Unternehmen</a></p><ul><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/#gruppe">Standorte</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/#historie">Historie</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/#staerken">Stärken &amp; Werte</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/referenzen/">Referenzen</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/referenzen/#fallstudien">Fallbeispiele</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/#zertifizierungen">Zertifizierungen</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/unternehmen/stellenangebote/">Stellenangebote</a></li></ul></div><div class="fcol"><p class="fcol__title">Info</p><ul><li><a href="/fuell-process.github.io/fuell-dispensing/ratgeber/">Ratgeber</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/glossar/">Glossar</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/videos/">Videos</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/downloads/">Downloads</a></li><li><a href="https://www.youtube.com/channel/UCuraxCQK4nHG1uWadnqBxdQ" target="_blank" rel="noopener">YouTube-Kanal <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li></ul></div><div class="fcol"><p class="fcol__title"><a href="/fuell-process.github.io/fuell-dispensing/kontakt/">Kontakt</a></p><ul><li><a href="/fuell-process.github.io/fuell-dispensing/kontakt/">Kontaktformular</a></li><li><a href="/fuell-process.github.io/fuell-dispensing/kontakt/#service">Service</a></li></ul></div></nav>
+    </div>
+    <div class="container footer__bottom"><span>© 2026 Füll Systembau GmbH</span>
+      <nav class="footer__links" aria-label="Impressum"><a href="/fuell-process.github.io/fuell-dispensing/impressum/">Impressum</a><a href="/fuell-process.github.io/fuell-dispensing/datenschutz/">Datenschutz</a><a href="/fuell-process.github.io/fuell-dispensing/agb/">AGB</a><button class="footer__consent" type="button" data-consent-open>Datenschutz-Einstellungen</button></nav></div>
+  </footer>
+  <div class="consent" id="consent" role="dialog" aria-modal="false" aria-labelledby="consent-t" aria-describedby="consent-x" hidden>
+    <button class="consent__x" type="button" data-consent="none" aria-label="Schließen – nur notwendige" title="Schließen – nur notwendige"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <p class="consent__title" id="consent-t">Datenschutz-Einstellungen</p>
+    <p class="consent__text" id="consent-x">Wir verwenden keine Cookies und kein Tracking. Externe Medien wie YouTube-Videos laden wir nur mit Ihrer Zustimmung – dabei werden Daten wie Ihre IP-Adresse an den Anbieter übertragen. Ihre Wahl können Sie jederzeit unten auf jeder Seite ändern.</p>
+    <div class="consent__prefs" id="consent-prefs" hidden>
+      <div class="consent__row"><div><strong>Notwendig</strong><span>Damit die Website funktioniert: Schutz der Formulare vor Missbrauch und das Speichern Ihrer Auswahl in diesem Browser.</span></div><span class="consent__always">Immer aktiv</span></div>
+      <div class="consent__row"><label for="consent-yt"><strong>Externe Medien (YouTube)</strong><span>Videos werden von YouTube (Google) geladen. Dabei werden Daten wie Ihre IP-Adresse an Google übertragen, auch in die USA.</span></label><input class="consent__switch" type="checkbox" role="switch" id="consent-yt"></div>
+    </div>
+    <div class="consent__btns">
+      <button class="btn consent__btn" type="button" data-consent="none">Nur notwendige</button>
+      <button class="btn consent__btn consent__btn--alt" type="button" data-consent-prefs aria-expanded="false" aria-controls="consent-prefs">Einstellungen</button>
+      <button class="btn consent__btn consent__btn--alt" type="button" data-consent="save" hidden>Auswahl speichern</button>
+      <button class="btn consent__btn" type="button" data-consent="all">Alle akzeptieren</button>
+    </div>
+    <p class="consent__links"><a href="/fuell-process.github.io/fuell-dispensing/datenschutz/">Datenschutzerklärung</a> · <a href="/fuell-process.github.io/fuell-dispensing/impressum/">Impressum</a></p>
+  </div>
+  <script src="/fuell-process.github.io/fuell-dispensing/assets/js/site.js?v=0f3649e9" defer></script>
+  <script src="/fuell-process.github.io/fuell-dispensing/assets/js/search.js?v=61a29fe3" defer></script>
+</body>
+</html>
