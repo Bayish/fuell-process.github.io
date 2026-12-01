@@ -169,7 +169,9 @@ a.menu__top:hover, .menu__item:hover .menu__top, .menu__item:focus-within .menu_
   .menu__item:hover .menu__sub, .menu__item:focus-within .menu__sub, .menu__item.open .menu__sub { opacity: 1; visibility: visible; transform: none; transition: opacity .2s, transform .25s var(--ease); }
   .menu__item:hover .menu__toggle svg, .menu__item.open .menu__toggle svg { transform: rotate(180deg); }
 }
-@media (max-width: 1240px) { .header__cta { display: none; } }
+/* desktop: the red "Kontakt" button instead of the menu item "Kontakt" (same link); burger menu (≤1080 px): the menu item with its dropdown */
+@media (max-width: 1080px) { .header__cta { display: none; } }
+@media (min-width: 1081px) { .menu__item--contact { display: none; } }
 @media (max-width: 1080px) {
   .burger { display: inline-flex; }
   .nav { position: absolute; left: 0; right: 0; top: 100%; padding: 0 var(--gutter); background: #fff; border-bottom: 1px solid var(--gray-100); box-shadow: 0 18px 30px rgba(0,0,0,.08); max-height: 0; overflow: hidden; opacity: 0; visibility: hidden; transition: max-height .4s var(--ease), opacity .3s, padding .4s, visibility 0s .4s; }
