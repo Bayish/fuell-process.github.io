@@ -203,3 +203,4 @@
 /* sections reached by a link with #anchor (photo page): not hidden under the sticky header */
 .section[id] { scroll-margin-top: 90px; }
 @media (prefers-reduced-motion: reduce) { .pg-card__media img { transition: none; } }
+.pg-contact__form { display: inline-flex; margin-top: 14px; }

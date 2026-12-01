@@ -129,6 +129,9 @@
       groups[kind].forEach(function (b) { b.addEventListener('click', function () { show(kind, b); }); });
     });
   });
+  // contact form: preselect "Worum geht es?" when the visitor comes from a product page (?thema=dosieranlage …)
+  var topic = new URLSearchParams(location.search).get('thema'), sel = document.getElementById('cf-interest');
+  if (topic && sel && sel.querySelector('option[value="' + topic.replace(/[^a-z]/g, '') + '"]')) sel.value = topic.replace(/[^a-z]/g, '');
   // reveal on scroll: elements marked in the HTML plus the building blocks of the sub-pages (added here, staggered per parent)
   var AUTO = '.head, .kn-prose > h2, .kn-table, .kn-cta, .pg-card, .kn-card, .pg-facts li, .pg-split__text, .pg-timeline li, .pg-dl, .pg-video, ' +
              '.kn-term, .qa, .pg-logos__group, .pg-chips li, .pg-contact__card, .pg-quote, .kn-letter h2';
