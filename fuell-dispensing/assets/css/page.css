@@ -204,3 +204,19 @@
 .section[id] { scroll-margin-top: 90px; }
 @media (prefers-reduced-motion: reduce) { .pg-card__media img { transition: none; } }
 .pg-contact__form { display: inline-flex; margin-top: 14px; }
+
+/* success story: challenge (yellow) and solution (green) under the lead, grey customer block after the article */
+.pg-story-intro { padding-top: 40px; padding-bottom: 8px; }
+.pg-story { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.pg-story__box { padding: 24px 26px; border-left: 5px solid; }
+.pg-story__box h2 { font-size: 20px; margin-bottom: 10px; }
+.pg-story__box p { margin: 0; color: var(--ink); line-height: 1.6; }
+.pg-story__box--challenge { background: #fff6d6; border-color: #e0b400; }
+.pg-story__box--solution { background: #e6f4ea; border-color: #2e7d46; }
+.pg-customer { display: flex; gap: 24px; align-items: center; padding: 24px 26px; background: var(--gray-100); color: var(--ink-2); }
+.pg-customer p, .pg-customer address { margin: 4px 0 0; font-style: normal; }
+.pg-customer span { font-weight: 700; }
+.pg-customer__name { font-family: var(--head); font-size: 20px; font-weight: 700; color: var(--ink); margin: 0 !important; }
+.pg-customer__logo img { max-width: 160px; height: auto; display: block; }
+.pg-draft { margin: 0; padding: 10px 16px; background: #fff6d6; border-bottom: 2px solid #e0b400; text-align: center; font-weight: 700; font-size: 15px; }
+@media (max-width: 760px) { .pg-story { grid-template-columns: 1fr; } .pg-customer { flex-direction: column; align-items: flex-start; } }
