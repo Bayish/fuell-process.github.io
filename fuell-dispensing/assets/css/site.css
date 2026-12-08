@@ -228,6 +228,7 @@ h2 { font-size: clamp(26px, 3vw, 38px); }
 .pain__icon { width: 40px; height: 40px; color: var(--red); margin-bottom: 16px; }
 .pain h3 { font-size: 18px; }
 .pain p { margin: 10px 0 0; color: var(--ink-2); font-size: 16px; }
+.pain__more { display: inline-flex; margin-top: 12px; font-size: 15px; }
 .outro { max-width: 70ch; margin: 32px 0 0; padding-left: 18px; border-left: 4px solid var(--red); font: 600 18px/1.5 var(--head); color: var(--ink-2); }
 .outro--row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px; max-width: none; }
 .outro--row p { margin: 0; max-width: 70ch; }
