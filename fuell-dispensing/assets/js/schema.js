@@ -213,9 +213,11 @@
     tbody.innerHTML = '';
     recipe.forEach(function (r, i) {
       var tr = document.createElement('tr');
-      tr.innerHTML = '<td class="c-n">' + (i + 1) + '</td><td><strong>' + r.name + '</strong><small>' + r.src + '</small></td>' +
+      // column order as in CALIPSO: dispense box, component, status, target, actual, time
+      tr.innerHTML = '<td class="c-n"><span class="cal-box" aria-hidden="true"></span><span class="cal-sr">' + (i + 1) + '</span></td><td><strong>' + r.name + '</strong><small>' + r.src + '</small></td>' +
+        '<td><span class="chip" data-state>' + L.wait + '</span></td>' +
         '<td class="c-num">' + nf(r.target, r.unit) + ' ' + r.unit + '</td><td class="c-num" data-ist>0 ' + r.unit + '</td>' +
-        '<td class="c-num" data-time>' + mmss(r.target / r.rate) + '</td><td><span class="chip" data-state>' + L.wait + '</span></td>';
+        '<td class="c-num" data-time>' + mmss(r.target / r.rate) + '</td>';
       tbody.appendChild(tr);
       rowEls.push({ tr: tr, ist: tr.querySelector('[data-ist]'), time: tr.querySelector('[data-time]'), state: tr.querySelector('[data-state]') });
     });
