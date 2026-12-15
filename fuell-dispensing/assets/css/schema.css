@@ -83,7 +83,7 @@
 .cal-info div:first-child { grid-column: 1 / -1; }
 .cal-info div { min-width: 0; }
 .cal-info dt { font: 600 13px/1.4 var(--c-font); color: var(--c-text); }
-.cal-info dd { margin: 3px 0 0; font: 400 15px/1.4 var(--c-font); color: var(--c-title); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cal-info dd { margin: 3px 0 0; font: 400 15px/1.4 var(--c-font); color: var(--c-title); overflow-wrap: break-word; }
 .cal-info [data-cal-total] { font-variant-numeric: tabular-nums; }
 .cal-bar { height: 4px; background: var(--c-line); overflow: hidden; }
 .cal-bar span { display: block; height: 100%; background: var(--c-blue); transform-origin: left; transform: scaleX(0); transition: transform .1s linear; }

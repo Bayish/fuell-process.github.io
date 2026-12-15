@@ -13,7 +13,7 @@
 .pg-facts li { display: flex; flex-direction: column; gap: 4px; padding: 16px 20px; background: #fff; border: 1px solid var(--gray-100); border-left-width: 0; }
 .pg-facts li:first-child { border-left-width: 1px; }
 .pg-facts strong { color: var(--red); font: 700 clamp(19px, 1.9vw, 24px)/1.15 var(--head); overflow-wrap: anywhere; }
-.pg-facts span { color: var(--ink-2); font-size: 14.5px; line-height: 1.4; }
+.pg-facts span { color: var(--ink-2); font-size: 14.5px; line-height: 1.4; hyphens: auto; overflow-wrap: break-word; }
 
 /* Text inside sections */
 .pg-prose { max-width: 860px; font-size: 17.5px; }
