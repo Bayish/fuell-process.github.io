@@ -498,7 +498,7 @@
       };
       SC.push(s);
     })();
-    (function () {   // 06 FS 188 – reactive components dosed and mixed, fed continuously into a following process
+    (function () {   // 06 FS Processer (formerly shown as FS 188) – components dosed and mixed in the process vessel, then fed into a following process
       var s = new Scene(); s.floor(7, 4);
       [-5, -3, -1].forEach(function (x) { s.tank(x, -2.4, 0.7, 2.0); });
       s.tank(2.0, -0.4, 1.0, 1.4);
