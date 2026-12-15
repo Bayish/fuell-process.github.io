@@ -65,7 +65,7 @@
 .s-cta .btns { justify-content: flex-start; }
 
 @media (max-width: 960px) {
-  .kn-layout, .kn-layout--term { grid-template-columns: 1fr; }
+  .kn-layout, .kn-layout--term { grid-template-columns: minmax(0, 1fr); }
   .kn-toc { position: static; }
 }
 @media (max-width: 640px) {

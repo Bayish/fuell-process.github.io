@@ -22,7 +22,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adju
 body { margin: 0; background: #fff; color: var(--ink); font: 17px/1.6 var(--body); }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--red); }
-h1, h2, h3 { font-family: var(--head); color: var(--ink-2); margin: 0; line-height: 1.15; letter-spacing: -0.01em; }
+h1, h2, h3 { font-family: var(--head); color: var(--ink-2); margin: 0; line-height: 1.15; letter-spacing: -0.01em; hyphens: auto; overflow-wrap: break-word; }
 h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; text-transform: uppercase; letter-spacing: .01em; }
 h3 { font-size: 21px; font-weight: 600; }
 .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); }

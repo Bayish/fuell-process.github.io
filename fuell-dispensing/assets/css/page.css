@@ -4,7 +4,7 @@
 .pg-hero { background: var(--gray-50); border-bottom: 1px solid var(--gray-100); }
 .pg-hero__in { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 64px); align-items: center; padding-block: clamp(32px, 4.5vw, 60px); }
 .pg-hero--plain .pg-hero__in { grid-template-columns: minmax(0, 860px); }
-.pg-hero h1 { font-size: clamp(30px, 4.2vw, 50px); font-weight: 700; line-height: 1.1; color: var(--ink-2); }
+.pg-hero h1 { font-size: clamp(30px, 4.2vw, 50px); font-weight: 700; line-height: 1.1; color: var(--ink-2); hyphens: auto; overflow-wrap: break-word; }
 .pg-hero__lead { max-width: 62ch; margin: 18px 0 0; font-size: 18.5px; line-height: 1.6; color: var(--ink-2); }
 .pg-hero__btns { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 12px; margin-top: 26px; }
 .pg-hero__media { margin: 0; }
