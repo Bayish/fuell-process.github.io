@@ -187,6 +187,11 @@
 .pg-gallery--duo { grid-template-rows: auto auto; gap: 16px; max-width: 900px; }
 .pg-gallery--duo .pg-gallery__item--tall { grid-row: span 2; }
 .pg-gallery--duo .pg-gallery__item img { aspect-ratio: auto; height: 100%; object-fit: contain; }
+/* studio gallery (cut-out product photos): warm backdrop like the hand-valve photo, red top edge, white photo background blends in (multiply) – nothing cropped */
+.pg-gallery--studio { gap: 20px; }
+.pg-gallery--studio .pg-gallery__item { justify-content: center; padding: clamp(18px, 3vw, 36px); background: linear-gradient(160deg, #f1ece6 0%, #e5ddd6 100%); border: 0; border-top: 4px solid var(--red); }
+.pg-gallery--studio .pg-gallery__item img { background: transparent; mix-blend-mode: multiply; }
+.pg-gallery--studio .pg-gallery__item figcaption { margin: 14px -4px 0; padding: 0; border: 0; text-align: center; }
 @media (max-width: 599px) { .pg-gallery--duo { grid-template-columns: 1fr !important; } .pg-gallery--duo .pg-gallery__item--tall { grid-row: auto; } .pg-gallery--duo .pg-gallery__item--tall img { max-height: 460px; } }
 /* desktop: magazine layout – tall photos span two rows, panoramas two columns; photos are never cropped (contain) */
 @media (min-width: 900px) {
