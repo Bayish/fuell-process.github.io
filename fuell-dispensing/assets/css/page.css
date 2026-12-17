@@ -235,6 +235,7 @@
 /* Product series (src/data/produkte.json): cards, comparison tables, notes, process graphics */
 .pg-pgroup { margin: 34px 0 14px; font-size: 19px; color: var(--ink-2); }
 .pg-pgroup:first-of-type { margin-top: 6px; }
+.pg-pgroup__lead { max-width: 72ch; margin: -6px 0 16px; color: var(--ink-2); font-size: 16px; line-height: 1.55; }   /* sentence from the product presentation under the group heading */
 .pg-pcards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .pg-pcard { display: flex; flex-direction: column; min-width: 0; background: #fff; border: 1px solid var(--gray-100); border-top: 4px solid var(--red); }
 .pg-pcard--featured { grid-column: span 2; border: 2px solid var(--red); border-top-width: 6px; }
